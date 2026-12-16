@@ -61,7 +61,7 @@ I also maintain smaller utilities, each designed for a narrow use case.
 > generated via [ghlog](https://github.com/dhth/ghlog)
 
 <!--START_SECTION:activity-->
-- 🗑️ deleted branch turbolift-unused-deps-check in [dhth/bmm](https://github.com/dhth/bmm)
+
 <!--END_SECTION:activity-->
 
 > More [here](https://dhth.github.io/activity/).
